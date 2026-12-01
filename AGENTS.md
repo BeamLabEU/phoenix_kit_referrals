@@ -183,9 +183,9 @@ This package has no router/signup UI/OAuth code of its own (those live in core
 auto-filled at signup, including OAuth) is implemented entirely as a client-side
 script rather than a server-side change:
 
-- `js_sources/0` (`lib/phoenix_kit_referrals.ex`, **no `@impl`** — older core releases
-  don't declare this callback; annotating it would warn under
-  `--warnings-as-errors`) ships `priv/static/assets/phoenix_kit_referrals.js` under the
+- `js_sources/0` (`lib/phoenix_kit_referrals.ex`, `@impl PhoenixKit.Module` — the
+  3.5.0 core floor declares this callback, so annotating it is safe) ships
+  `priv/static/assets/phoenix_kit_referrals.js` under the
   global `PhoenixKitReferralsHooks`. Core's `:phoenix_kit_js_sources` compiler folds it
   into the host's `phoenix_kit_modules.js`, already spread into `window.PhoenixKitHooks`
   / LiveSocket by the host's `app.js` (wired once by `mix phoenix_kit.install` /
@@ -266,7 +266,7 @@ levels: `BUG - CRITICAL`, `BUG - HIGH`, `BUG - MEDIUM`, `IMPROVEMENT - HIGH`,
 
 ## External Dependencies
 
-- **PhoenixKit** (`~> 1.7`, via `pk_dep/3`) — Module behaviour, Settings API, shared
+- **PhoenixKit** (`>= 3.5.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
   components, RepoHelper, Utils (Date, UUID, Routes), `Users.Auth`, Dashboard tabs.
 - **Phoenix LiveView** (`~> 1.1`) — admin LiveViews.
 - **ex_doc** (`~> 0.34`, dev only) — documentation generation.
