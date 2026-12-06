@@ -37,7 +37,7 @@ defmodule PhoenixKitReferralsTest do
     test "matches the package version declared in mix.exs" do
       vsn = :phoenix_kit_referrals |> Application.spec(:vsn) |> to_string()
 
-      assert PhoenixKitReferrals.version() == "0.8.0"
+      assert PhoenixKitReferrals.version() == "0.9.0"
       assert PhoenixKitReferrals.version() == vsn
     end
   end
@@ -77,7 +77,7 @@ defmodule PhoenixKitReferralsTest do
     test "tracks whether the installed core exposes the invite-only gate" do
       # The probe decides whether the settings UI offers the grandfather toggle
       # at all, so it has to name a function core really has. The floor is
-      # `>= 3.5.0 and < 4.0.0`, which always ships the gate; pointing this at
+      # `>= 3.11.0 and < 4.0.0`, which always ships the gate; pointing this at
       # a renamed or misspelled entry point would silently hide the toggle forever.
       Code.ensure_loaded!(PhoenixKit.Users.Referrals)
 

@@ -9,12 +9,10 @@
 #
 #   createdb phoenix_kit_referrals_test
 #
-# Core's versioned chain still creates this module's tables, so the schema is
-# built by `PhoenixKit.Migration.ensure_current/2`, the same call a host app
-# makes; then this module's own chain (`PhoenixKitReferrals.Migrations`,
-# V1 adopts those tables) runs on top, as `mix phoenix_kit.update` runs it.
-
-Code.require_file(Path.expand("support/test_repo.ex", __DIR__))
+# Core's schema is built by `PhoenixKit.Migration.ensure_current/2`, the same
+# call a host app makes; since core 3.0 that no longer creates this module's
+# tables, so this module's own chain (`PhoenixKitReferrals.Migrations`) runs on
+# top and creates them, as `mix phoenix_kit.update` runs it.
 
 alias PhoenixKitReferrals.Migrations
 alias PhoenixKitReferrals.Test.Repo, as: TestRepo

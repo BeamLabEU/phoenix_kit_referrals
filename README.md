@@ -9,11 +9,13 @@ Referral codes module for [PhoenixKit](https://github.com/BeamLabEU/phoenix_kit)
 Issue and manage referral codes, enforce per-code and per-user limits, track usage, and
 (optionally) require or apply a code at user registration.
 
-This module was extracted from PhoenixKit core. The referral tables
-(`phoenix_kit_referral_codes`, `phoenix_kit_referral_code_usage`) are still created by
-PhoenixKit's own migrations — this package ships the schemas, the business logic, and the
-admin UI that read and write them. Installing the package is enough; no extra migration
-step is required.
+This module was extracted from PhoenixKit core. It owns the referral tables
+(`phoenix_kit_referral_codes`, `phoenix_kit_referral_code_usage`) and ships the schemas,
+the business logic, and the admin UI that read and write them. Since core 3.0 the tables
+are created by this package's own migration chain (`PhoenixKitReferrals.Migrations`), not
+by core's: after adding the dependency, run `mix phoenix_kit.update` (it runs every
+installed module's chain after core's) and commit the migration file it writes. On a
+database upgraded from core 2.x the tables already exist and are left as they are.
 
 ## Features
 
@@ -38,8 +40,8 @@ Add it to your PhoenixKit host app's deps:
 ```elixir
 def deps do
   [
-    {:phoenix_kit, ">= 3.5.0 and < 4.0.0"},
-    {:phoenix_kit_referrals, "~> 0.6"}
+    {:phoenix_kit, ">= 3.11.0 and < 4.0.0"},
+    {:phoenix_kit_referrals, "~> 0.9"}
   ]
 end
 ```

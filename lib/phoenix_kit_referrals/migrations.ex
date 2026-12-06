@@ -7,15 +7,17 @@ defmodule PhoenixKitReferrals.Migrations do
 
   ## What V1 is
 
-  An ADOPTION step for the two tables core's chain creates for this module:
-  `phoenix_kit_referral_codes` and `phoenix_kit_referral_code_usage`. Their shape is core's V135 baseline; no later core version reshapes them. The statements below re-state what a fresh core install builds today, with core's exact object names.
+  An ADOPTION step for the two tables core 2.x's chain created for this module:
+  `phoenix_kit_referral_codes` and `phoenix_kit_referral_code_usage`. Their shape
+  is core's V135 baseline, which no later core version reshaped. The statements
+  below re-state what a core 2.x install built, with core's exact object names.
 
-    * On every existing install the tables are already there: each `CREATE
-      TABLE IF NOT EXISTS`, guarded `DO $$ … pg_constraint … $$` block and
-      `CREATE INDEX IF NOT EXISTS` finds its target and does nothing. The only
-      new object is the `pkref_schema:1` marker.
-    * On an install whose core no longer creates the tables, the same
-      statements create them, identical to what core built.
+    * On an install upgraded from core 2.x the tables are already there: each
+      `CREATE TABLE IF NOT EXISTS`, guarded `DO $$ … pg_constraint … $$` block
+      and `CREATE INDEX IF NOT EXISTS` finds its target and does nothing. The
+      only new object is the `pkref_schema:1` marker.
+    * On a fresh install (core 3.0 and later no longer create the tables), the
+      same statements create them, identical to what core built.
       `test/integration/migrations_build_alone_test.exs` proves that against
       core's chain (core's `PhoenixKit.TestSupport.ModuleChainCheck`).
 
@@ -30,8 +32,8 @@ defmodule PhoenixKitReferrals.Migrations do
   ## What `down/1` is NOT
 
   `down/1` rewrites the version marker; it never drops a table. The rows are
-  the site's referral codes and their usage, and on every current install core
-  created the tables.
+  the site's referral codes and their usage, and on an install upgraded from
+  core 2.x core created the tables.
   `test/phoenix_kit_referrals/migrations_test.exs` pins this by asserting that no
   statement this module can emit matches `DROP`, `TRUNCATE` or `DELETE`.
 

@@ -1,8 +1,8 @@
 defmodule PhoenixKitReferrals.Integration.MigrationsBuildAloneTest do
   @moduledoc """
-  This module's chain builds its two tables exactly as core's chain does, on
-  a database where core did not create them — the proof core needs before it
-  stops creating them (core's `dev_docs/plans/2026-10-25-module-table-ownership.md`).
+  This module's chain builds its two tables exactly as core 2.x's chain did, on
+  a database where core did not create them — which, since core 3.0, is every
+  fresh install (core's `dev_docs/plans/2026-10-25-module-table-ownership.md`).
 
   `PhoenixKit.TestSupport.ModuleChainCheck` does the work in a scratch schema
   of its own, through `Ecto.Migrator` — so `ExUnit.Case`, not `DataCase`, and

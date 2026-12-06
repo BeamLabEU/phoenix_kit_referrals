@@ -9,11 +9,12 @@ per-user limits, track usage, and (optionally) require or apply a code at user
 registration. Implements the `PhoenixKit.Module` behaviour for auto-discovery by a
 parent Phoenix application.
 
-This module was **extracted from PhoenixKit core**. Core's versioned migrations still
-create the two referral tables (`phoenix_kit_referral_codes`,
-`phoenix_kit_referral_code_usage`), but their shape is this module's:
-`PhoenixKitReferrals.Migrations` (its V1 adopts them) is where every change goes.
-`mix phoenix_kit.update` runs it after core's chain; nothing to do by hand.
+This module was **extracted from PhoenixKit core**. The two referral tables
+(`phoenix_kit_referral_codes`, `phoenix_kit_referral_code_usage`) are this module's:
+since core 3.0 core's chain no longer creates them, and `PhoenixKitReferrals.Migrations`
+(its V1 creates them on a fresh install and adopts them on one upgraded from core 2.x) is
+where every change goes. `mix phoenix_kit.update` runs it after core's chain; nothing to do
+by hand.
 
 ## Common Commands
 
@@ -45,7 +46,7 @@ host app's repo via `PhoenixKit.RepoHelper.repo/0`.
 lib/
   phoenix_kit_referrals.ex                     # Main module — ReferralCode schema + context + PhoenixKit.Module behaviour
   phoenix_kit_referrals/
-    migrations.ex                              # Own migration chain (V1 adopts the two core-created tables)
+    migrations.ex                              # Own migration chain (V1 creates/adopts the two tables)
     referral_code_usage.ex                     # ReferralCodeUsage schema + usage queries/stats
     paths.ex                                   # Centralized URL path helpers
     routes.ex                                  # Admin route macros (admin_routes/0, admin_locale_routes/0)
@@ -120,10 +121,9 @@ marker `pkref_schema:<N>` as a `COMMENT ON TABLE` on `phoenix_kit_referral_codes
 reads as 0), currently **V1**. The SQL is data (`up_statements/2`, `down_statements/2`);
 `up/1` / `down/1` `execute/1` it, so they only work inside an `Ecto.Migration` run.
 
-- **V1 adopts the two tables core's chain creates**, exactly as a fresh core install builds
-  them (core's V135 baseline; no later core version reshapes them), with core's names. On
-  existing installs only the marker is new; where core no longer creates the tables, the
-  same statements create them.
+- **V1 adopts the two tables core 2.x's chain created**, exactly as its V135 baseline built
+  them, with core's names. On an install upgraded from core 2.x only the marker is new; on a
+  fresh core 3.x install (core no longer creates them) the same statements create them.
 - **A change to these tables is a new version here, never a core migration** — core refuses
   one since V223 (its `PhoenixKit.Migrations.ModuleOwnedTables`; plan: core's
   `dev_docs/plans/2026-10-25-module-table-ownership.md`). Until core's `ExpectedSchema` hands
@@ -139,7 +139,8 @@ reads as 0), currently **V1**. The SQL is data (`up_statements/2`, `down_stateme
   `PhoenixKit.TestSupport.ModuleChainCheck` to prove the chain builds the
   tables without core. They use `PhoenixKitReferrals.Test.Repo` (`test/support/test_repo.ex`)
   against `phoenix_kit_referrals_test`; `test_helper.exs` builds core's chain with
-  `ensure_current/2`, replays `up_statements/1`, and excludes `:integration` without a
+  `ensure_current/2` (which no longer creates these tables), replays `up_statements/1`
+  (which does), and excludes `:integration` without a
   database.
 
 ## Critical Conventions
@@ -184,7 +185,7 @@ auto-filled at signup, including OAuth) is implemented entirely as a client-side
 script rather than a server-side change:
 
 - `js_sources/0` (`lib/phoenix_kit_referrals.ex`, `@impl PhoenixKit.Module` — the
-  3.5.0 core floor declares this callback, so annotating it is safe) ships
+  3.11.0 core floor declares this callback, so annotating it is safe) ships
   `priv/static/assets/phoenix_kit_referrals.js` under the
   global `PhoenixKitReferralsHooks`. Core's `:phoenix_kit_js_sources` compiler folds it
   into the host's `phoenix_kit_modules.js`, already spread into `window.PhoenixKitHooks`
@@ -266,7 +267,7 @@ levels: `BUG - CRITICAL`, `BUG - HIGH`, `BUG - MEDIUM`, `IMPROVEMENT - HIGH`,
 
 ## External Dependencies
 
-- **PhoenixKit** (`>= 3.5.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
+- **PhoenixKit** (`>= 3.11.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
   components, RepoHelper, Utils (Date, UUID, Routes), `Users.Auth`, Dashboard tabs.
 - **Phoenix LiveView** (`~> 1.1`) — admin LiveViews.
 - **ex_doc** (`~> 0.34`, dev only) — documentation generation.

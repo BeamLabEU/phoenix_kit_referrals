@@ -1,7 +1,7 @@
 defmodule PhoenixKitReferrals.MixProject do
   use Mix.Project
 
-  @version "0.8.0"
+  @version "0.9.0"
   @source_url "https://github.com/BeamLabEU/phoenix_kit_referrals"
 
   def project do
@@ -78,9 +78,9 @@ defmodule PhoenixKitReferrals.MixProject do
       # pk_dep/3 keeps a plain Hex pin by default (so published builds + CI are
       # unchanged) but swaps in a local path dep when PHOENIX_KIT_PATH is set —
       # see the helper above. This matches the sibling modules + the template.
-      # Floor 3.5.0, the ecosystem-wide minimum core. The ceiling is open
-      # through core 3.x (see test/core_pin_conformance_test.exs).
-      pk_dep(:phoenix_kit, ">= 3.5.0 and < 4.0.0"),
+      # Floor 3.11.0, the core this release is built and tested against. The
+      # ceiling is open through core 3.x (see test/core_pin_conformance_test.exs).
+      pk_dep(:phoenix_kit, ">= 3.11.0 and < 4.0.0"),
 
       # LiveView is needed for the admin pages.
       {:phoenix_live_view, "~> 1.1"},
