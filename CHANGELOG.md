@@ -4,6 +4,18 @@ All notable changes to **PhoenixKitReferrals** are documented here. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.9.0 - 2026-12-06
+
+### Changed
+
+- **Core pin raised to `>= 3.11.0 and < 4.0.0`** (was `>= 2.65.0 and < 4.0.0` in 0.8.0). This release is built and tested against core 3.11.0; a host on an older core keeps 0.8.0. With the floor past the 2.x callbacks, `js_sources/0` now carries `@impl PhoenixKit.Module`, and the test suite no longer carries the exclusions for cores that lacked `PhoenixKit.TestSupport.ModuleChainCheck` or `expected_schema/0`.
+- Dependency refresh, including `db_connection` 2.10.3 (EEF-CVE-2026-133555), `ecto` / `ecto_sql` 3.15.0 and `postgrex` 0.23.0.
+
+### Fixed
+
+- **README: the install instructions now say to run `mix phoenix_kit.update`.** They said the referral tables are created by core's migrations and no migration step is needed, which has not been true since core 3.0: this module's own chain (`PhoenixKitReferrals.Migrations`) creates them, and `mix phoenix_kit.update` runs it. The README's dependency snippet also named the current core range and `~> 0.9`. The same stale "core still creates the tables" wording is corrected in the `PhoenixKitReferrals.Migrations` docs. No migration; V1's statements are unchanged.
+- A test that checked `ReferralCodeUsage.exists_for_user?/1` with `function_exported?/3` passed or failed depending on test order (the module was not always loaded yet); it now loads the module first. The test helper no longer compiles the test repo a second time.
+
 ## 0.8.0 - 2026-10-27
 
 ### Changed
