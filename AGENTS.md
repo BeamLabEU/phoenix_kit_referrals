@@ -185,7 +185,7 @@ auto-filled at signup, including OAuth) is implemented entirely as a client-side
 script rather than a server-side change:
 
 - `js_sources/0` (`lib/phoenix_kit_referrals.ex`, `@impl PhoenixKit.Module` — the
-  3.11.0 core floor declares this callback, so annotating it is safe) ships
+  3.13.0 core floor declares this callback, so annotating it is safe) ships
   `priv/static/assets/phoenix_kit_referrals.js` under the
   global `PhoenixKitReferralsHooks`. Core's `:phoenix_kit_js_sources` compiler folds it
   into the host's `phoenix_kit_modules.js`, already spread into `window.PhoenixKitHooks`
@@ -267,7 +267,7 @@ levels: `BUG - CRITICAL`, `BUG - HIGH`, `BUG - MEDIUM`, `IMPROVEMENT - HIGH`,
 
 ## External Dependencies
 
-- **PhoenixKit** (`>= 3.11.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
+- **PhoenixKit** (`>= 3.13.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
   components, RepoHelper, Utils (Date, UUID, Routes), `Users.Auth`, Dashboard tabs.
 - **Phoenix LiveView** (`~> 1.1`) — admin LiveViews.
 - **ex_doc** (`~> 0.34`, dev only) — documentation generation.

@@ -40,7 +40,7 @@ Add it to your PhoenixKit host app's deps:
 ```elixir
 def deps do
   [
-    {:phoenix_kit, ">= 3.11.0 and < 4.0.0"},
+    {:phoenix_kit, ">= 3.13.0 and < 4.0.0"},
     {:phoenix_kit_referrals, "~> 0.9"}
   ]
 end
