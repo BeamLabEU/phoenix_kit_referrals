@@ -77,7 +77,7 @@ defmodule PhoenixKitReferralsTest do
     test "tracks whether the installed core exposes the invite-only gate" do
       # The probe decides whether the settings UI offers the grandfather toggle
       # at all, so it has to name a function core really has. The floor is
-      # `>= 3.13.0 and < 4.0.0`, which always ships the gate; pointing this at
+      # `>= 3.14.1 and < 4.0.0`, which always ships the gate; pointing this at
       # a renamed or misspelled entry point would silently hide the toggle forever.
       Code.ensure_loaded!(PhoenixKit.Users.Referrals)
 
