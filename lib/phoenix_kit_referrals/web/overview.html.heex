@@ -144,7 +144,7 @@
                   %{label: gettext("Used by"), value: usage_user_email(usage)},
                   %{
                     label: gettext("Date"),
-                    value: Calendar.strftime(usage.date_used, "%b %d, %Y %H:%M")
+                    value: PhoenixKit.Utils.Date.strftime(usage.date_used, "%b %d, %Y %H:%M")
                   }
                 ]
               end
@@ -168,7 +168,7 @@
                   </.table_default_cell>
                   <.table_default_cell>
                     <div class="text-sm">
-                      {Calendar.strftime(usage.date_used, "%b %d, %Y %H:%M")}
+                      {PhoenixKit.Utils.Date.strftime(usage.date_used, "%b %d, %Y %H:%M")}
                     </div>
                   </.table_default_cell>
                 </.table_default_row>

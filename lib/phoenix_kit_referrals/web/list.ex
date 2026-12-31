@@ -97,7 +97,7 @@ defmodule PhoenixKitReferrals.Web.List do
   end
 
   defp expiration_text(nil), do: gettext("Never")
-  defp expiration_text(date), do: Calendar.strftime(date, "%b %d, %Y")
+  defp expiration_text(date), do: PhoenixKit.Utils.Date.strftime(date, "%b %d, %Y")
 
   defp creator_email(%{creator: %{email: email}}) when is_binary(email), do: email
   defp creator_email(_), do: gettext("Unknown")
