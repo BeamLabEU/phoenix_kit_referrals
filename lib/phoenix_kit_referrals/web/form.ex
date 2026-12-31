@@ -28,7 +28,6 @@ defmodule PhoenixKitReferrals.Web.Form do
       |> assign(:code_uuid, code_uuid)
       |> assign(:page_title, page_title(mode))
       |> assign(:project_title, project_title)
-      |> assign(:search_results, [])
       |> assign(:selected_beneficiary, nil)
       |> load_code_data(mode, code_uuid)
       |> load_form_data()
@@ -105,27 +104,21 @@ defmodule PhoenixKitReferrals.Web.Form do
     end
   end
 
-  def handle_event("search_beneficiary", %{"search" => search_term}, socket) do
-    search_results =
-      if String.length(search_term) >= 2 do
-        Auth.search_users(search_term)
+  # The beneficiary typeahead is core's `<.search_picker>`: it sends the
+  # query here and draws the rows it gets back.
+  def handle_event("picker_search", %{"q" => query}, socket) when is_binary(query) do
+    rows =
+      if String.length(String.trim(query)) >= 2 do
+        query |> Auth.search_users() |> Enum.map(&picker_row/1)
       else
         []
       end
 
-    socket =
-      socket
-      |> assign(:search_results, search_results)
-
-    {:noreply, socket}
+    {:noreply, push_event(socket, "picker_results", %{q: query, results: rows, has_more: false})}
   end
 
-  def handle_event("select_beneficiary", %{"user_uuid" => user_uuid}, socket) do
-    # Find the selected user from search results
-    selected_user =
-      Enum.find(socket.assigns.search_results, fn user ->
-        user.uuid == user_uuid
-      end)
+  def handle_event("picker_pick", %{"uuid" => user_uuid}, socket) when is_binary(user_uuid) do
+    selected_user = Auth.get_user(user_uuid)
 
     # Update the changeset with the selected beneficiary, preserving other changes
     current_changes = socket.assigns.changeset.changes
@@ -144,10 +137,14 @@ defmodule PhoenixKitReferrals.Web.Form do
       socket
       |> assign(:changeset, changeset)
       |> assign(:selected_beneficiary, selected_user)
-      |> assign(:search_results, [])
+      |> push_event("picker_staged", %{})
 
     {:noreply, socket}
   end
+
+  # A search or pick without the picker's shape.
+  def handle_event(event, _params, socket) when event in ["picker_search", "picker_pick"],
+    do: {:noreply, socket}
 
   def handle_event("clear_beneficiary", _params, socket) do
     # Clear the beneficiary selection while preserving other changes
@@ -164,7 +161,6 @@ defmodule PhoenixKitReferrals.Web.Form do
       socket
       |> assign(:changeset, changeset)
       |> assign(:selected_beneficiary, nil)
-      |> assign(:search_results, [])
 
     {:noreply, socket}
   end
@@ -174,6 +170,18 @@ defmodule PhoenixKitReferrals.Web.Form do
   end
 
   # Private functions
+
+  defp picker_row(user) do
+    name = [user.first_name, user.last_name] |> Enum.reject(&(&1 in [nil, ""])) |> Enum.join(" ")
+    handle = if user.username, do: "@" <> user.username
+
+    %{
+      kind: "user",
+      uuid: user.uuid,
+      label: user.email,
+      sublabel: [handle, name] |> Enum.reject(&(&1 in [nil, ""])) |> Enum.join(" · ")
+    }
+  end
 
   defp put_generated_code(socket, random_code) do
     # Get current changeset changes and add the generated code

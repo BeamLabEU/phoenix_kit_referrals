@@ -96,43 +96,16 @@
             />
           <% else %>
             <%!-- Search Input --%>
-            <div class="relative">
-              <input
-                type="text"
-                class="input w-full"
-                placeholder={gettext("Search users by email, username, or name...")}
-                phx-change="search_beneficiary"
-                phx-debounce="300"
-                name="search"
-                autocomplete="off"
-              />
-
-              <%!-- Search Results Dropdown --%>
-              <%= if length(@search_results) > 0 do %>
-                <div class="absolute z-50 w-full mt-1 bg-base-100 border border-base-300 rounded-lg shadow-lg max-h-60 overflow-y-auto">
-                  <%= for user <- @search_results do %>
-                    <button
-                      type="button"
-                      class="w-full p-3 text-left hover:bg-base-200 border-b border-base-300 last:border-b-0 focus:bg-base-200 focus:outline-none"
-                      phx-click="select_beneficiary"
-                      phx-value-user_uuid={user.uuid}
-                    >
-                      <div class="font-medium">{user.email}</div>
-                      <%= if user.username do %>
-                        <div class="text-sm text-base-content/60">
-                          @{user.username}
-                        </div>
-                      <% end %>
-                      <%= if user.first_name || user.last_name do %>
-                        <div class="text-sm text-base-content/70">
-                          {user.first_name} {user.last_name}
-                        </div>
-                      <% end %>
-                    </button>
-                  <% end %>
-                </div>
-              <% end %>
-            </div>
+            <.search_picker
+              id="beneficiary-search"
+              dropdown_id="beneficiary-search-results"
+              close_on_pick
+              class="input w-full"
+              placeholder={gettext("Search users by email, username, or name...")}
+              searching_label={gettext("Searching…")}
+              no_matches_label={gettext("No matches")}
+              row_layout="stacked"
+            />
           <% end %>
 
           <label class="mt-2 label">
