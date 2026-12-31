@@ -8,6 +8,8 @@ defmodule PhoenixKitReferrals.Web.List do
   # Rebind gettext macros to the referrals module's own catalogs (priv/gettext).
   use Gettext, backend: PhoenixKitReferrals.Gettext
 
+  import PhoenixKitReferrals.Web.UserLabel, only: [user_label: 1]
+
   alias PhoenixKit.Settings
   alias PhoenixKitReferrals, as: Referrals
   alias PhoenixKitReferrals.Paths
@@ -99,11 +101,9 @@ defmodule PhoenixKitReferrals.Web.List do
   defp expiration_text(nil), do: gettext("Never")
   defp expiration_text(date), do: PhoenixKit.Utils.Date.strftime(date, "%b %d, %Y")
 
-  defp creator_email(%{creator: %{email: email}}) when is_binary(email), do: email
-  defp creator_email(_), do: gettext("Unknown")
+  defp creator_email(code), do: user_label(code.creator) || gettext("Unknown")
 
-  defp beneficiary_email(%{beneficiary_user: %{email: email}}) when is_binary(email), do: email
-  defp beneficiary_email(_), do: gettext("None")
+  defp beneficiary_email(code), do: user_label(code.beneficiary_user) || gettext("None")
 
   # Row actions, shared between the desktop table cell and the mobile card
   # footer so both stay in sync.

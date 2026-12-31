@@ -8,6 +8,8 @@ defmodule PhoenixKitReferrals.Web.Form do
   # Rebind gettext macros to the referrals module's own catalogs (priv/gettext).
   use Gettext, backend: PhoenixKitReferrals.Gettext
 
+  import PhoenixKitReferrals.Web.UserLabel, only: [user_label: 1]
+
   require Logger
 
   alias PhoenixKit.Settings
@@ -45,23 +47,9 @@ defmodule PhoenixKitReferrals.Web.Form do
     # Phoenix.Naming.resource_name/1, e.g. `to_form(changeset).name`.
     code_params = Map.get(params, "phoenix_kit_referrals", %{})
 
-    # Add beneficiary if selected (dual-write both integer and UUID)
-    updated_params =
-      case socket.assigns.selected_beneficiary do
-        nil ->
-          code_params
-
-        beneficiary ->
-          code_params
-          |> Map.put("beneficiary_uuid", beneficiary.uuid)
-      end
-
-    # Create changeset for validation
     changeset =
-      case socket.assigns.mode do
-        :new -> Referrals.changeset(%Referrals{}, updated_params)
-        :edit -> Referrals.changeset(socket.assigns.code, updated_params)
-      end
+      socket
+      |> code_changeset(put_beneficiary(code_params, socket))
       |> Map.put(:action, :validate)
 
     socket =
@@ -77,16 +65,7 @@ defmodule PhoenixKitReferrals.Web.Form do
     # Phoenix.Naming.resource_name/1, e.g. `to_form(changeset).name`.
     code_params = Map.get(params, "phoenix_kit_referrals", %{})
 
-    # Ensure beneficiary is included if selected (dual-write both integer and UUID)
-    updated_code_params =
-      case socket.assigns.selected_beneficiary do
-        nil ->
-          code_params
-
-        beneficiary ->
-          code_params
-          |> Map.put("beneficiary_uuid", beneficiary.uuid)
-      end
+    updated_code_params = put_beneficiary(code_params, socket)
 
     case socket.assigns.mode do
       :new -> create_code(socket, updated_code_params)
@@ -118,25 +97,10 @@ defmodule PhoenixKitReferrals.Web.Form do
   end
 
   def handle_event("picker_pick", %{"uuid" => user_uuid}, socket) when is_binary(user_uuid) do
-    selected_user = Auth.get_user(user_uuid)
-
-    # Update the changeset with the selected beneficiary, preserving other changes
-    current_changes = socket.assigns.changeset.changes
-
-    updated_changes =
-      current_changes
-      |> Map.put(:beneficiary_uuid, if(selected_user, do: selected_user.uuid))
-
-    changeset =
-      case socket.assigns.mode do
-        :new -> Referrals.changeset(%Referrals{}, updated_changes)
-        :edit -> Referrals.changeset(socket.assigns.code, updated_changes)
-      end
-
     socket =
-      socket
-      |> assign(:changeset, changeset)
-      |> assign(:selected_beneficiary, selected_user)
+      user_uuid
+      |> Auth.get_user()
+      |> then(&assign_beneficiary(socket, &1))
       |> push_event("picker_staged", %{})
 
     {:noreply, socket}
@@ -147,22 +111,7 @@ defmodule PhoenixKitReferrals.Web.Form do
     do: {:noreply, socket}
 
   def handle_event("clear_beneficiary", _params, socket) do
-    # Clear the beneficiary selection while preserving other changes
-    current_changes = socket.assigns.changeset.changes
-    updated_changes = Map.delete(current_changes, :beneficiary)
-
-    changeset =
-      case socket.assigns.mode do
-        :new -> Referrals.changeset(%Referrals{}, updated_changes)
-        :edit -> Referrals.changeset(socket.assigns.code, updated_changes)
-      end
-
-    socket =
-      socket
-      |> assign(:changeset, changeset)
-      |> assign(:selected_beneficiary, nil)
-
-    {:noreply, socket}
+    {:noreply, assign_beneficiary(socket, nil)}
   end
 
   def handle_event("cancel", _params, socket) do
@@ -171,41 +120,47 @@ defmodule PhoenixKitReferrals.Web.Form do
 
   # Private functions
 
+  # Selects a user (or nobody) as the beneficiary, keeping the other edits.
+  defp assign_beneficiary(socket, user) do
+    changes = Map.put(socket.assigns.changeset.changes, :beneficiary_uuid, user && user.uuid)
+
+    socket
+    |> assign(:changeset, code_changeset(socket, changes))
+    |> assign(:selected_beneficiary, user)
+  end
+
+  # The selection lives in the socket, not in a form field. "Nobody" is sent as
+  # an explicit nil: a missing key would leave a saved beneficiary in place.
+  defp put_beneficiary(code_params, socket) do
+    beneficiary = socket.assigns.selected_beneficiary
+    Map.put(code_params, "beneficiary_uuid", beneficiary && beneficiary.uuid)
+  end
+
+  defp code_changeset(socket, attrs),
+    do: Referrals.changeset(socket.assigns.code || %Referrals{}, attrs)
+
   defp picker_row(user) do
-    name = [user.first_name, user.last_name] |> Enum.reject(&(&1 in [nil, ""])) |> Enum.join(" ")
-    handle = if user.username, do: "@" <> user.username
+    label = user_label(user) || gettext("Unknown")
 
     %{
       kind: "user",
       uuid: user.uuid,
-      label: user.email,
-      sublabel: [handle, name] |> Enum.reject(&(&1 in [nil, ""])) |> Enum.join(" · ")
+      label: label,
+      sublabel: user |> user_details() |> Enum.reject(&(&1 == label)) |> Enum.join(" · ")
     }
   end
 
+  # The "@username" and the name, whichever the user has.
+  defp user_details(user) do
+    name = [user.first_name, user.last_name] |> Enum.reject(&(&1 in [nil, ""])) |> Enum.join(" ")
+    handle = if user.username not in [nil, ""], do: "@" <> user.username
+
+    Enum.reject([handle, name], &(&1 in [nil, ""]))
+  end
+
   defp put_generated_code(socket, random_code) do
-    # Get current changeset changes and add the generated code
-    current_changes = socket.assigns.changeset.changes
-    updated_changes = Map.put(current_changes, :code, random_code)
-
-    # Add beneficiary if selected
-    final_changes =
-      case socket.assigns.selected_beneficiary do
-        nil ->
-          updated_changes
-
-        beneficiary ->
-          updated_changes
-          |> Map.put(:beneficiary_uuid, beneficiary.uuid)
-      end
-
-    changeset =
-      case socket.assigns.mode do
-        :new -> Referrals.changeset(%Referrals{}, final_changes)
-        :edit -> Referrals.changeset(socket.assigns.code, final_changes)
-      end
-
-    assign(socket, :changeset, changeset)
+    changes = Map.put(socket.assigns.changeset.changes, :code, random_code)
+    assign(socket, :changeset, code_changeset(socket, changes))
   end
 
   defp generate_failed_message do
@@ -249,7 +204,7 @@ defmodule PhoenixKitReferrals.Web.Form do
     selected_beneficiary =
       case code.beneficiary_uuid do
         nil -> nil
-        beneficiary_uuid -> Auth.get_user_for_selection(beneficiary_uuid)
+        beneficiary_uuid -> Auth.get_user(beneficiary_uuid)
       end
 
     socket

@@ -13,7 +13,7 @@ defmodule PhoenixKitReferrals.Migrations do
   below re-state what a core 2.x install built, with core's exact object names.
 
     * On an install upgraded from core 2.x the tables are already there: each
-      `CREATE TABLE IF NOT EXISTS`, guarded `DO $$ … pg_constraint … $$` block
+      `CREATE TABLE IF NOT EXISTS`, guarded `DO` block (`ModuleChain.guarded_constraint/4`)
       and `CREATE INDEX IF NOT EXISTS` finds its target and does nothing. The
       only new object is the `pkref_schema:1` marker.
     * On a fresh install (core 3.0 and later no longer create the tables), the
@@ -53,10 +53,9 @@ defmodule PhoenixKitReferrals.Migrations do
   alias PhoenixKit.Migrations.ModuleChain
 
   @current_version 1
-  @marker_prefix "pkref_schema:"
   @version_table "phoenix_kit_referral_codes"
   # A namespaced marker; a table without one (or with a foreign comment) reads 0.
-  @marker [marker_prefix: @marker_prefix]
+  @marker [marker_prefix: "pkref_schema:"]
 
   @spec current_version() :: pos_integer()
   def current_version, do: @current_version
@@ -106,7 +105,7 @@ defmodule PhoenixKitReferrals.Migrations do
 
   @doc """
   The SQL `up/1` executes, as data — the testable single source. Every
-  statement is idempotent (`IF NOT EXISTS` / guarded `DO $$` block /
+  statement is idempotent (`IF NOT EXISTS` / guarded `DO` block /
   `COMMENT`), so it is safe to replay on an install where core already created
   the tables and on one with none of them.
 
@@ -128,7 +127,7 @@ defmodule PhoenixKitReferrals.Migrations do
 
     List.flatten([
       v1_statements(prefix, p),
-      "COMMENT ON TABLE #{p}#{@version_table} IS '#{@marker_prefix}#{target}'"
+      marker_comment(prefix, target)
     ])
   end
 
@@ -137,14 +136,16 @@ defmodule PhoenixKitReferrals.Migrations do
   def down_statements(prefix \\ "public", target \\ 0)
       when is_integer(target) and target >= 0 do
     prefix = ModuleChain.prefix!(prefix: prefix)
-    p = "#{prefix}."
 
     if target > 0 do
-      ["COMMENT ON TABLE #{p}#{@version_table} IS '#{@marker_prefix}#{target}'"]
+      [marker_comment(prefix, target)]
     else
-      ["COMMENT ON TABLE #{p}#{@version_table} IS NULL"]
+      ["COMMENT ON TABLE #{prefix}.#{@version_table} IS NULL"]
     end
   end
+
+  defp marker_comment(prefix, version),
+    do: ModuleChain.version_comment(@version_table, version, [prefix: prefix] ++ @marker)
 
   # ── V1: adoption of the tables core's chain creates ─────────────────────
 

@@ -21,7 +21,7 @@ msgstr ""
 msgid "Activate"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:92
+#: lib/phoenix_kit_referrals/web/list.ex:94
 #, elixir-autogen, elixir-format
 msgid "Active"
 msgstr ""
@@ -43,7 +43,7 @@ msgstr ""
 msgid "Are you sure you want to delete this referral?"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:95
+#: lib/phoenix_kit_referrals/web/list.ex:97
 #: lib/phoenix_kit_referrals/web/list.html.heex:129
 #: lib/phoenix_kit_referrals/web/overview.html.heex:78
 #: lib/phoenix_kit_referrals/web/overview.html.heex:88
@@ -61,12 +61,12 @@ msgstr ""
 msgid "Brief description of this referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:173
+#: lib/phoenix_kit_referrals/web/form.html.heex:156
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:81
+#: lib/phoenix_kit_referrals/web/form.html.heex:74
 #, elixir-autogen, elixir-format
 msgid "Clear selection"
 msgstr ""
@@ -93,7 +93,7 @@ msgstr ""
 msgid "Create First Referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:166
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
 #, elixir-autogen, elixir-format
 msgid "Create Referral"
 msgstr ""
@@ -108,13 +108,13 @@ msgstr ""
 msgid "Create your first referral to start tracking user registrations."
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:94
+#: lib/phoenix_kit_referrals/web/list.ex:96
 #: lib/phoenix_kit_referrals/web/list.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Created By"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:125
+#: lib/phoenix_kit_referrals/web/settings.html.heex:123
 #, elixir-autogen, elixir-format
 msgid "Current Configuration"
 msgstr ""
@@ -130,7 +130,7 @@ msgstr ""
 msgid "Deactivate"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:87
+#: lib/phoenix_kit_referrals/web/list.ex:89
 #: lib/phoenix_kit_referrals/web/list.html.heex:124
 #: lib/phoenix_kit_referrals/web/overview.html.heex:76
 #: lib/phoenix_kit_referrals/web/overview.html.heex:86
@@ -144,12 +144,12 @@ msgid "Description *"
 msgstr ""
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:62
-#: lib/phoenix_kit_referrals/web/settings.html.heex:130
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Disabled"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:338
+#: lib/phoenix_kit_referrals/web/form.ex:293
 #, elixir-autogen, elixir-format
 msgid "Edit Referral"
 msgstr ""
@@ -159,7 +159,7 @@ msgstr ""
 msgid "Edit referral details"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:159
+#: lib/phoenix_kit_referrals/web/settings.html.heex:157
 #, elixir-autogen, elixir-format
 msgid "Enable referrals above to access configuration options and allow users to create referrals."
 msgstr ""
@@ -170,7 +170,7 @@ msgid "Enable referrals in Modules to get started"
 msgstr ""
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:62
-#: lib/phoenix_kit_referrals/web/settings.html.heex:130
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Enabled"
 msgstr ""
@@ -180,7 +180,7 @@ msgstr ""
 msgid "Enter code or generate random"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:102
+#: lib/phoenix_kit_referrals/web/settings.html.heex:101
 #, elixir-autogen, elixir-format
 msgid "Enter max referrals"
 msgstr ""
@@ -190,43 +190,43 @@ msgstr ""
 msgid "Enter max uses"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:89
+#: lib/phoenix_kit_referrals/web/list.ex:91
 #: lib/phoenix_kit_referrals/web/list.html.heex:126
 #, elixir-autogen, elixir-format
 msgid "Expiration"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:140
+#: lib/phoenix_kit_referrals/web/form.html.heex:123
 #, elixir-autogen, elixir-format
 msgid "Expiration Date"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:318
+#: lib/phoenix_kit_referrals/web/form.ex:273
 #, elixir-autogen, elixir-format
 msgid "Failed to create referral. Please check the errors below."
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:54
+#: lib/phoenix_kit_referrals/web/list.ex:56
 #, elixir-autogen, elixir-format
 msgid "Failed to delete referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:146
+#: lib/phoenix_kit_referrals/web/settings.ex:147
 #, elixir-autogen, elixir-format
 msgid "Failed to update maximum referrals per user"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:116
+#: lib/phoenix_kit_referrals/web/settings.ex:117
 #, elixir-autogen, elixir-format
 msgid "Failed to update maximum uses per referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:77
+#: lib/phoenix_kit_referrals/web/list.ex:79
 #, elixir-autogen, elixir-format
 msgid "Failed to update referral status"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:332
+#: lib/phoenix_kit_referrals/web/form.ex:287
 #, elixir-autogen, elixir-format
 msgid "Failed to update referral. Please check the errors below."
 msgstr ""
@@ -247,42 +247,42 @@ msgstr ""
 msgid "Go to Modules"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:114
+#: lib/phoenix_kit_referrals/web/settings.html.heex:112
 #, elixir-autogen, elixir-format
 msgid "How many referrals each user can create (1-1,000)"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:125
+#: lib/phoenix_kit_referrals/web/form.html.heex:108
 #, elixir-autogen, elixir-format
 msgid "How many times can this referral be used?"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:89
+#: lib/phoenix_kit_referrals/web/settings.html.heex:88
 #, elixir-autogen, elixir-format
 msgid "How many times each referral can be used (1-10,000)"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:92
+#: lib/phoenix_kit_referrals/web/list.ex:94
 #, elixir-autogen, elixir-format
 msgid "Inactive"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:154
+#: lib/phoenix_kit_referrals/web/form.html.heex:137
 #, elixir-autogen, elixir-format
 msgid "Inactive referrals cannot be used for registration"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:151
+#: lib/phoenix_kit_referrals/web/form.html.heex:134
 #, elixir-autogen, elixir-format
 msgid "Is active?"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:27
+#: lib/phoenix_kit_referrals/web/list.ex:29
 #, elixir-autogen, elixir-format
 msgid "Issue and track referrals for user registration"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:144
+#: lib/phoenix_kit_referrals/web/form.html.heex:127
 #, elixir-autogen, elixir-format
 msgid "Leave empty for no expiration"
 msgstr ""
@@ -292,22 +292,22 @@ msgstr ""
 msgid "Make referrals mandatory for user registration"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:145
+#: lib/phoenix_kit_referrals/web/settings.html.heex:143
 #, elixir-autogen, elixir-format
 msgid "Max referrals per user:"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:141
+#: lib/phoenix_kit_referrals/web/settings.html.heex:139
 #, elixir-autogen, elixir-format
 msgid "Max uses per referral:"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:97
+#: lib/phoenix_kit_referrals/web/settings.html.heex:96
 #, elixir-autogen, elixir-format
 msgid "Maximum Referrals Per User"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:124
+#: lib/phoenix_kit_referrals/web/form.html.heex:107
 #, elixir-autogen, elixir-format
 msgid "Maximum Uses *"
 msgstr ""
@@ -317,28 +317,28 @@ msgstr ""
 msgid "Maximum Uses Per Referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:139
+#: lib/phoenix_kit_referrals/web/settings.ex:140
 #, elixir-autogen, elixir-format
 msgid "Maximum referrals per user updated to %{count}"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:109
+#: lib/phoenix_kit_referrals/web/settings.ex:110
 #, elixir-autogen, elixir-format
 msgid "Maximum uses per referral updated to %{count}"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:99
+#: lib/phoenix_kit_referrals/web/list.ex:101
 #, elixir-autogen, elixir-format
 msgid "Never"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:337
+#: lib/phoenix_kit_referrals/web/form.ex:292
 #: lib/phoenix_kit_referrals/web/list.html.heex:78
 #, elixir-autogen, elixir-format
 msgid "New Referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:137
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
 #, elixir-autogen, elixir-format
 msgid "No"
 msgstr ""
@@ -350,7 +350,7 @@ msgstr ""
 
 #: lib/phoenix_kit_referrals/web/list.ex:106
 #: lib/phoenix_kit_referrals/web/list.html.heex:176
-#: lib/phoenix_kit_referrals/web/overview.ex:42
+#: lib/phoenix_kit_referrals/web/overview.ex:43
 #, elixir-autogen, elixir-format
 msgid "None"
 msgstr ""
@@ -360,50 +360,50 @@ msgstr ""
 msgid "Optional"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:113
+#: lib/phoenix_kit_referrals/web/form.html.heex:96
 #, elixir-autogen, elixir-format
 msgid "Optional: Search and select a user who will benefit from this referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:153
+#: lib/phoenix_kit_referrals/web/settings.ex:154
 #, elixir-autogen, elixir-format
 msgid "Please enter a valid number between 1 and 1,000"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.ex:123
+#: lib/phoenix_kit_referrals/web/settings.ex:124
 #, elixir-autogen, elixir-format
 msgid "Please enter a valid number between 1 and 10,000"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:66
+#: lib/phoenix_kit_referrals/web/list.ex:68
 #, elixir-autogen, elixir-format
 msgid "Referral activated"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:312
+#: lib/phoenix_kit_referrals/web/form.ex:267
 #, elixir-autogen, elixir-format
 msgid "Referral created successfully!"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:66
+#: lib/phoenix_kit_referrals/web/list.ex:68
 #, elixir-autogen, elixir-format
 msgid "Referral deactivated"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:47
+#: lib/phoenix_kit_referrals/web/list.ex:49
 #, elixir-autogen, elixir-format
 msgid "Referral deleted successfully"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:326
+#: lib/phoenix_kit_referrals/web/form.ex:281
 #, elixir-autogen, elixir-format
 msgid "Referral updated successfully!"
 msgstr ""
 
 #: lib/phoenix_kit_referrals.ex:840
-#: lib/phoenix_kit_referrals/web/list.ex:26
+#: lib/phoenix_kit_referrals/web/list.ex:28
 #: lib/phoenix_kit_referrals/web/list.html.heex:93
-#: lib/phoenix_kit_referrals/web/overview.ex:26
+#: lib/phoenix_kit_referrals/web/overview.ex:28
 #: lib/phoenix_kit_referrals/web/settings.ex:23
 #, elixir-autogen, elixir-format
 msgid "Referrals"
@@ -411,7 +411,7 @@ msgstr ""
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:196
 #: lib/phoenix_kit_referrals/web/overview.html.heex:187
-#: lib/phoenix_kit_referrals/web/settings.html.heex:157
+#: lib/phoenix_kit_referrals/web/settings.html.heex:155
 #, elixir-autogen, elixir-format
 msgid "Referrals Disabled"
 msgstr ""
@@ -464,22 +464,22 @@ msgstr ""
 msgid "Required"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:135
+#: lib/phoenix_kit_referrals/web/settings.html.heex:133
 #, elixir-autogen, elixir-format
 msgid "Required:"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:104
+#: lib/phoenix_kit_referrals/web/form.html.heex:86
 #, elixir-autogen, elixir-format
 msgid "Search users by email, username, or name..."
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:130
+#: lib/phoenix_kit_referrals/web/form.html.heex:113
 #, elixir-autogen, elixir-format
 msgid "Set how many users can register using this referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:91
+#: lib/phoenix_kit_referrals/web/list.ex:93
 #: lib/phoenix_kit_referrals/web/list.html.heex:58
 #: lib/phoenix_kit_referrals/web/list.html.heex:127
 #: lib/phoenix_kit_referrals/web/overview.html.heex:89
@@ -489,7 +489,7 @@ msgid "Status"
 msgstr ""
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:60
-#: lib/phoenix_kit_referrals/web/settings.html.heex:128
+#: lib/phoenix_kit_referrals/web/settings.html.heex:126
 #, elixir-autogen, elixir-format
 msgid "Status:"
 msgstr ""
@@ -506,19 +506,20 @@ msgstr ""
 msgid "Total Uses"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:103
+#: lib/phoenix_kit_referrals/web/form.ex:143
+#: lib/phoenix_kit_referrals/web/list.ex:104
 #: lib/phoenix_kit_referrals/web/list.html.heex:167
 #: lib/phoenix_kit_referrals/web/overview.ex:48
 #, elixir-autogen, elixir-format
 msgid "Unknown"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:166
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
 #, elixir-autogen, elixir-format
 msgid "Update Referral"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/list.ex:88
+#: lib/phoenix_kit_referrals/web/list.ex:90
 #: lib/phoenix_kit_referrals/web/list.html.heex:125
 #: lib/phoenix_kit_referrals/web/overview.html.heex:77
 #: lib/phoenix_kit_referrals/web/overview.html.heex:87
@@ -537,17 +538,17 @@ msgstr ""
 msgid "Used Referrals"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:137
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
 #, elixir-autogen, elixir-format
 msgid "Yes"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:110
+#: lib/phoenix_kit_referrals/web/settings.html.heex:108
 #, elixir-autogen, elixir-format
 msgid "referrals"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:85
+#: lib/phoenix_kit_referrals/web/settings.html.heex:84
 #, elixir-autogen, elixir-format
 msgid "uses"
 msgstr ""
@@ -557,7 +558,7 @@ msgstr ""
 msgid "Referrals, tracking, and reward programs"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.ex:212
+#: lib/phoenix_kit_referrals/web/form.ex:167
 #, elixir-autogen, elixir-format
 msgid "Could not generate an unused code. Please try again or enter one manually."
 msgstr ""
@@ -573,7 +574,7 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/overview.ex:45
+#: lib/phoenix_kit_referrals/web/overview.ex:46
 #, elixir-autogen, elixir-format
 msgid "Deleted code"
 msgstr ""
@@ -608,7 +609,7 @@ msgstr ""
 msgid "Max uses"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:106
+#: lib/phoenix_kit_referrals/web/form.html.heex:88
 #, elixir-autogen, elixir-format
 msgid "No matches"
 msgstr ""
@@ -619,7 +620,7 @@ msgstr ""
 msgid "No referral codes have been used yet."
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/overview.ex:27
+#: lib/phoenix_kit_referrals/web/overview.ex:29
 #, elixir-autogen, elixir-format
 msgid "Program overview and recent activity"
 msgstr ""
@@ -629,7 +630,7 @@ msgstr ""
 msgid "Recent Activity"
 msgstr ""
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:105
+#: lib/phoenix_kit_referrals/web/form.html.heex:87
 #, elixir-autogen, elixir-format
 msgid "Searching…"
 msgstr ""
@@ -648,4 +649,9 @@ msgstr ""
 #: lib/phoenix_kit_referrals/web/overview.html.heex:60
 #, elixir-autogen, elixir-format
 msgid "View all"
+msgstr ""
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:89
+#, elixir-autogen, elixir-format
+msgid "Adding…"
 msgstr ""

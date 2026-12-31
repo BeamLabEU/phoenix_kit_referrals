@@ -162,7 +162,7 @@
                   <.table_default_cell>
                     <div class="text-sm">
                       <%= if code.creator do %>
-                        {code.creator.email}
+                        {creator_email(code)}
                       <% else %>
                         <span class="text-gray-500">{gettext("Unknown")}</span>
                       <% end %>
@@ -171,7 +171,7 @@
                   <.table_default_cell>
                     <div class="text-sm">
                       <%= if code.beneficiary_user do %>
-                        {code.beneficiary_user.email}
+                        {beneficiary_email(code)}
                       <% else %>
                         <span class="text-gray-500">{gettext("None")}</span>
                       <% end %>

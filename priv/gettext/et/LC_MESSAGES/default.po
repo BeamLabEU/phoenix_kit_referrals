@@ -21,7 +21,7 @@ msgstr "Toimingud"
 msgid "Activate"
 msgstr "Aktiveeri"
 
-#: lib/phoenix_kit_referrals/web/list.ex:92
+#: lib/phoenix_kit_referrals/web/list.ex:94
 #, elixir-autogen, elixir-format
 msgid "Active"
 msgstr "Aktiivne"
@@ -43,7 +43,7 @@ msgstr "Kõik soovitused"
 msgid "Are you sure you want to delete this referral?"
 msgstr "Kas oled kindel, et soovid selle soovituse kustutada?"
 
-#: lib/phoenix_kit_referrals/web/list.ex:95
+#: lib/phoenix_kit_referrals/web/list.ex:97
 #: lib/phoenix_kit_referrals/web/list.html.heex:129
 #: lib/phoenix_kit_referrals/web/overview.html.heex:78
 #: lib/phoenix_kit_referrals/web/overview.html.heex:88
@@ -61,12 +61,12 @@ msgstr "Kasusaaja kasutaja"
 msgid "Brief description of this referral"
 msgstr "Selle soovituse lühikirjeldus"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:173
+#: lib/phoenix_kit_referrals/web/form.html.heex:156
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Tühista"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:81
+#: lib/phoenix_kit_referrals/web/form.html.heex:74
 #, elixir-autogen, elixir-format
 msgid "Clear selection"
 msgstr "Tühjenda valik"
@@ -93,7 +93,7 @@ msgstr "Seadista soovituste käitumine ja piirangud"
 msgid "Create First Referral"
 msgstr "Loo esimene soovitus"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:166
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
 #, elixir-autogen, elixir-format
 msgid "Create Referral"
 msgstr "Loo soovitus"
@@ -108,13 +108,13 @@ msgstr "Loo uus soovitus kasutaja registreerimiseks"
 msgid "Create your first referral to start tracking user registrations."
 msgstr "Loo esimene soovitus, et alustada registreerimiste jälgimist."
 
-#: lib/phoenix_kit_referrals/web/list.ex:94
+#: lib/phoenix_kit_referrals/web/list.ex:96
 #: lib/phoenix_kit_referrals/web/list.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Created By"
 msgstr "Loonud"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:125
+#: lib/phoenix_kit_referrals/web/settings.html.heex:123
 #, elixir-autogen, elixir-format
 msgid "Current Configuration"
 msgstr "Praegune seadistus"
@@ -130,7 +130,7 @@ msgstr "Praegu saadaval"
 msgid "Deactivate"
 msgstr "Deaktiveeri"
 
-#: lib/phoenix_kit_referrals/web/list.ex:87
+#: lib/phoenix_kit_referrals/web/list.ex:89
 #: lib/phoenix_kit_referrals/web/list.html.heex:124
 #: lib/phoenix_kit_referrals/web/overview.html.heex:76
 #: lib/phoenix_kit_referrals/web/overview.html.heex:86
@@ -144,12 +144,12 @@ msgid "Description *"
 msgstr "Kirjeldus *"
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:62
-#: lib/phoenix_kit_referrals/web/settings.html.heex:130
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Disabled"
 msgstr "Keelatud"
 
-#: lib/phoenix_kit_referrals/web/form.ex:338
+#: lib/phoenix_kit_referrals/web/form.ex:293
 #, elixir-autogen, elixir-format
 msgid "Edit Referral"
 msgstr "Muuda soovitust"
@@ -159,7 +159,7 @@ msgstr "Muuda soovitust"
 msgid "Edit referral details"
 msgstr "Muuda soovituse andmeid"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:159
+#: lib/phoenix_kit_referrals/web/settings.html.heex:157
 #, elixir-autogen, elixir-format
 msgid "Enable referrals above to access configuration options and allow users to create referrals."
 msgstr "Luba soovitused ülal, et avada seadistusvalikud ja lubada kasutajatel soovitusi luua."
@@ -170,7 +170,7 @@ msgid "Enable referrals in Modules to get started"
 msgstr "Alustamiseks luba soovitused Moodulites"
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:62
-#: lib/phoenix_kit_referrals/web/settings.html.heex:130
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
 #, elixir-autogen, elixir-format
 msgid "Enabled"
 msgstr "Lubatud"
@@ -180,7 +180,7 @@ msgstr "Lubatud"
 msgid "Enter code or generate random"
 msgstr "Sisesta kood või genereeri juhuslik"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:102
+#: lib/phoenix_kit_referrals/web/settings.html.heex:101
 #, elixir-autogen, elixir-format
 msgid "Enter max referrals"
 msgstr "Sisesta max soovitusi"
@@ -190,43 +190,43 @@ msgstr "Sisesta max soovitusi"
 msgid "Enter max uses"
 msgstr "Sisesta max kasutusi"
 
-#: lib/phoenix_kit_referrals/web/list.ex:89
+#: lib/phoenix_kit_referrals/web/list.ex:91
 #: lib/phoenix_kit_referrals/web/list.html.heex:126
 #, elixir-autogen, elixir-format
 msgid "Expiration"
 msgstr "Aegumine"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:140
+#: lib/phoenix_kit_referrals/web/form.html.heex:123
 #, elixir-autogen, elixir-format
 msgid "Expiration Date"
 msgstr "Aegumiskuupäev"
 
-#: lib/phoenix_kit_referrals/web/form.ex:318
+#: lib/phoenix_kit_referrals/web/form.ex:273
 #, elixir-autogen, elixir-format
 msgid "Failed to create referral. Please check the errors below."
 msgstr "Soovituse loomine ebaõnnestus. Kontrolli allolevaid vigu."
 
-#: lib/phoenix_kit_referrals/web/list.ex:54
+#: lib/phoenix_kit_referrals/web/list.ex:56
 #, elixir-autogen, elixir-format
 msgid "Failed to delete referral"
 msgstr "Soovituse kustutamine ebaõnnestus"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:146
+#: lib/phoenix_kit_referrals/web/settings.ex:147
 #, elixir-autogen, elixir-format
 msgid "Failed to update maximum referrals per user"
 msgstr "Maksimaalsete soovituste arvu kasutaja kohta uuendamine ebaõnnestus"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:116
+#: lib/phoenix_kit_referrals/web/settings.ex:117
 #, elixir-autogen, elixir-format
 msgid "Failed to update maximum uses per referral"
 msgstr "Maksimaalsete kasutuste arvu soovituse kohta uuendamine ebaõnnestus"
 
-#: lib/phoenix_kit_referrals/web/list.ex:77
+#: lib/phoenix_kit_referrals/web/list.ex:79
 #, elixir-autogen, elixir-format
 msgid "Failed to update referral status"
 msgstr "Soovituse oleku uuendamine ebaõnnestus"
 
-#: lib/phoenix_kit_referrals/web/form.ex:332
+#: lib/phoenix_kit_referrals/web/form.ex:287
 #, elixir-autogen, elixir-format
 msgid "Failed to update referral. Please check the errors below."
 msgstr "Soovituse uuendamine ebaõnnestus. Kontrolli allolevaid vigu."
@@ -247,42 +247,42 @@ msgstr "Genereeri"
 msgid "Go to Modules"
 msgstr "Mine moodulite juurde"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:114
+#: lib/phoenix_kit_referrals/web/settings.html.heex:112
 #, elixir-autogen, elixir-format
 msgid "How many referrals each user can create (1-1,000)"
 msgstr "Mitu soovitust saab iga kasutaja luua (1–1000)"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:125
+#: lib/phoenix_kit_referrals/web/form.html.heex:108
 #, elixir-autogen, elixir-format
 msgid "How many times can this referral be used?"
 msgstr "Mitu korda saab seda soovitust kasutada?"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:89
+#: lib/phoenix_kit_referrals/web/settings.html.heex:88
 #, elixir-autogen, elixir-format
 msgid "How many times each referral can be used (1-10,000)"
 msgstr "Mitu korda saab iga soovitust kasutada (1–10 000)"
 
-#: lib/phoenix_kit_referrals/web/list.ex:92
+#: lib/phoenix_kit_referrals/web/list.ex:94
 #, elixir-autogen, elixir-format
 msgid "Inactive"
 msgstr "Mitteaktiivne"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:154
+#: lib/phoenix_kit_referrals/web/form.html.heex:137
 #, elixir-autogen, elixir-format
 msgid "Inactive referrals cannot be used for registration"
 msgstr "Mitteaktiivseid soovitusi ei saa registreerimiseks kasutada"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:151
+#: lib/phoenix_kit_referrals/web/form.html.heex:134
 #, elixir-autogen, elixir-format
 msgid "Is active?"
 msgstr "Kas aktiivne?"
 
-#: lib/phoenix_kit_referrals/web/list.ex:27
+#: lib/phoenix_kit_referrals/web/list.ex:29
 #, elixir-autogen, elixir-format
 msgid "Issue and track referrals for user registration"
 msgstr "Väljasta ja jälgi soovitusi kasutajate registreerimiseks"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:144
+#: lib/phoenix_kit_referrals/web/form.html.heex:127
 #, elixir-autogen, elixir-format
 msgid "Leave empty for no expiration"
 msgstr "Jäta tühjaks, kui aegumist pole"
@@ -292,22 +292,22 @@ msgstr "Jäta tühjaks, kui aegumist pole"
 msgid "Make referrals mandatory for user registration"
 msgstr "Muuda soovitused registreerimiseks kohustuslikuks"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:145
+#: lib/phoenix_kit_referrals/web/settings.html.heex:143
 #, elixir-autogen, elixir-format
 msgid "Max referrals per user:"
 msgstr "Max soovitusi kasutaja kohta:"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:141
+#: lib/phoenix_kit_referrals/web/settings.html.heex:139
 #, elixir-autogen, elixir-format
 msgid "Max uses per referral:"
 msgstr "Max kasutusi soovituse kohta:"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:97
+#: lib/phoenix_kit_referrals/web/settings.html.heex:96
 #, elixir-autogen, elixir-format
 msgid "Maximum Referrals Per User"
 msgstr "Maksimaalne soovituste arv kasutaja kohta"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:124
+#: lib/phoenix_kit_referrals/web/form.html.heex:107
 #, elixir-autogen, elixir-format
 msgid "Maximum Uses *"
 msgstr "Maksimaalne kasutuste arv *"
@@ -317,28 +317,28 @@ msgstr "Maksimaalne kasutuste arv *"
 msgid "Maximum Uses Per Referral"
 msgstr "Maksimaalne kasutuste arv soovituse kohta"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:139
+#: lib/phoenix_kit_referrals/web/settings.ex:140
 #, elixir-autogen, elixir-format
 msgid "Maximum referrals per user updated to %{count}"
 msgstr "Maksimaalne soovituste arv kasutaja kohta uuendatud väärtusele %{count}"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:109
+#: lib/phoenix_kit_referrals/web/settings.ex:110
 #, elixir-autogen, elixir-format
 msgid "Maximum uses per referral updated to %{count}"
 msgstr "Maksimaalne kasutuste arv soovituse kohta uuendatud väärtusele %{count}"
 
-#: lib/phoenix_kit_referrals/web/list.ex:99
+#: lib/phoenix_kit_referrals/web/list.ex:101
 #, elixir-autogen, elixir-format
 msgid "Never"
 msgstr "Mitte kunagi"
 
-#: lib/phoenix_kit_referrals/web/form.ex:337
+#: lib/phoenix_kit_referrals/web/form.ex:292
 #: lib/phoenix_kit_referrals/web/list.html.heex:78
 #, elixir-autogen, elixir-format
 msgid "New Referral"
 msgstr "Uus soovitus"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:137
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
 #, elixir-autogen, elixir-format
 msgid "No"
 msgstr "Ei"
@@ -350,7 +350,7 @@ msgstr "Soovitusi pole"
 
 #: lib/phoenix_kit_referrals/web/list.ex:106
 #: lib/phoenix_kit_referrals/web/list.html.heex:176
-#: lib/phoenix_kit_referrals/web/overview.ex:42
+#: lib/phoenix_kit_referrals/web/overview.ex:43
 #, elixir-autogen, elixir-format
 msgid "None"
 msgstr "Puudub"
@@ -360,50 +360,50 @@ msgstr "Puudub"
 msgid "Optional"
 msgstr "Valikuline"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:113
+#: lib/phoenix_kit_referrals/web/form.html.heex:96
 #, elixir-autogen, elixir-format
 msgid "Optional: Search and select a user who will benefit from this referral"
 msgstr "Valikuline: otsi ja vali kasutaja, kes saab sellest soovitusest kasu"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:153
+#: lib/phoenix_kit_referrals/web/settings.ex:154
 #, elixir-autogen, elixir-format
 msgid "Please enter a valid number between 1 and 1,000"
 msgstr "Sisesta kehtiv arv vahemikus 1 kuni 1000"
 
-#: lib/phoenix_kit_referrals/web/settings.ex:123
+#: lib/phoenix_kit_referrals/web/settings.ex:124
 #, elixir-autogen, elixir-format
 msgid "Please enter a valid number between 1 and 10,000"
 msgstr "Sisesta kehtiv arv vahemikus 1 kuni 10 000"
 
-#: lib/phoenix_kit_referrals/web/list.ex:66
+#: lib/phoenix_kit_referrals/web/list.ex:68
 #, elixir-autogen, elixir-format
 msgid "Referral activated"
 msgstr "Soovitus aktiveeritud"
 
-#: lib/phoenix_kit_referrals/web/form.ex:312
+#: lib/phoenix_kit_referrals/web/form.ex:267
 #, elixir-autogen, elixir-format
 msgid "Referral created successfully!"
 msgstr "Soovitus edukalt loodud!"
 
-#: lib/phoenix_kit_referrals/web/list.ex:66
+#: lib/phoenix_kit_referrals/web/list.ex:68
 #, elixir-autogen, elixir-format
 msgid "Referral deactivated"
 msgstr "Soovitus deaktiveeritud"
 
-#: lib/phoenix_kit_referrals/web/list.ex:47
+#: lib/phoenix_kit_referrals/web/list.ex:49
 #, elixir-autogen, elixir-format
 msgid "Referral deleted successfully"
 msgstr "Soovitus edukalt kustutatud"
 
-#: lib/phoenix_kit_referrals/web/form.ex:326
+#: lib/phoenix_kit_referrals/web/form.ex:281
 #, elixir-autogen, elixir-format
 msgid "Referral updated successfully!"
 msgstr "Soovitus edukalt uuendatud!"
 
 #: lib/phoenix_kit_referrals.ex:840
-#: lib/phoenix_kit_referrals/web/list.ex:26
+#: lib/phoenix_kit_referrals/web/list.ex:28
 #: lib/phoenix_kit_referrals/web/list.html.heex:93
-#: lib/phoenix_kit_referrals/web/overview.ex:26
+#: lib/phoenix_kit_referrals/web/overview.ex:28
 #: lib/phoenix_kit_referrals/web/settings.ex:23
 #, elixir-autogen, elixir-format
 msgid "Referrals"
@@ -411,7 +411,7 @@ msgstr "Soovitused"
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:196
 #: lib/phoenix_kit_referrals/web/overview.html.heex:187
-#: lib/phoenix_kit_referrals/web/settings.html.heex:157
+#: lib/phoenix_kit_referrals/web/settings.html.heex:155
 #, elixir-autogen, elixir-format
 msgid "Referrals Disabled"
 msgstr "Soovitused keelatud"
@@ -464,22 +464,22 @@ msgstr "Nõua soovitusi"
 msgid "Required"
 msgstr "Kohustuslik"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:135
+#: lib/phoenix_kit_referrals/web/settings.html.heex:133
 #, elixir-autogen, elixir-format
 msgid "Required:"
 msgstr "Kohustuslik:"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:104
+#: lib/phoenix_kit_referrals/web/form.html.heex:86
 #, elixir-autogen, elixir-format
 msgid "Search users by email, username, or name..."
 msgstr "Otsi kasutajaid e-posti, kasutajanime või nime järgi..."
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:130
+#: lib/phoenix_kit_referrals/web/form.html.heex:113
 #, elixir-autogen, elixir-format
 msgid "Set how many users can register using this referral"
 msgstr "Määra, mitu kasutajat saavad selle soovitusega registreeruda"
 
-#: lib/phoenix_kit_referrals/web/list.ex:91
+#: lib/phoenix_kit_referrals/web/list.ex:93
 #: lib/phoenix_kit_referrals/web/list.html.heex:58
 #: lib/phoenix_kit_referrals/web/list.html.heex:127
 #: lib/phoenix_kit_referrals/web/overview.html.heex:89
@@ -489,7 +489,7 @@ msgid "Status"
 msgstr "Olek"
 
 #: lib/phoenix_kit_referrals/web/list.html.heex:60
-#: lib/phoenix_kit_referrals/web/settings.html.heex:128
+#: lib/phoenix_kit_referrals/web/settings.html.heex:126
 #, elixir-autogen, elixir-format
 msgid "Status:"
 msgstr "Olek:"
@@ -506,19 +506,20 @@ msgstr "Soovitusi kokku"
 msgid "Total Uses"
 msgstr "Kasutusi kokku"
 
-#: lib/phoenix_kit_referrals/web/list.ex:103
+#: lib/phoenix_kit_referrals/web/form.ex:143
+#: lib/phoenix_kit_referrals/web/list.ex:104
 #: lib/phoenix_kit_referrals/web/list.html.heex:167
 #: lib/phoenix_kit_referrals/web/overview.ex:48
 #, elixir-autogen, elixir-format
 msgid "Unknown"
 msgstr "Tundmatu"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:166
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
 #, elixir-autogen, elixir-format
 msgid "Update Referral"
 msgstr "Uuenda soovitust"
 
-#: lib/phoenix_kit_referrals/web/list.ex:88
+#: lib/phoenix_kit_referrals/web/list.ex:90
 #: lib/phoenix_kit_referrals/web/list.html.heex:125
 #: lib/phoenix_kit_referrals/web/overview.html.heex:77
 #: lib/phoenix_kit_referrals/web/overview.html.heex:87
@@ -537,17 +538,17 @@ msgstr "Kasutuspiirangud"
 msgid "Used Referrals"
 msgstr "Kasutatud soovitused"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:137
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
 #, elixir-autogen, elixir-format
 msgid "Yes"
 msgstr "Jah"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:110
+#: lib/phoenix_kit_referrals/web/settings.html.heex:108
 #, elixir-autogen, elixir-format
 msgid "referrals"
 msgstr "soovitust"
 
-#: lib/phoenix_kit_referrals/web/settings.html.heex:85
+#: lib/phoenix_kit_referrals/web/settings.html.heex:84
 #, elixir-autogen, elixir-format
 msgid "uses"
 msgstr "kasutust"
@@ -557,7 +558,7 @@ msgstr "kasutust"
 msgid "Referrals, tracking, and reward programs"
 msgstr "Soovitused, jälgimine ja preemiaprogrammid"
 
-#: lib/phoenix_kit_referrals/web/form.ex:212
+#: lib/phoenix_kit_referrals/web/form.ex:167
 #, elixir-autogen, elixir-format
 msgid "Could not generate an unused code. Please try again or enter one manually."
 msgstr "Vaba koodi genereerimine ebaõnnestus. Proovige uuesti või sisestage kood käsitsi."
@@ -573,7 +574,7 @@ msgstr "Kontod, mis loodi enne, kui suunamiskood muutus kohustuslikuks, säilita
 msgid "Date"
 msgstr "Kuupäev"
 
-#: lib/phoenix_kit_referrals/web/overview.ex:45
+#: lib/phoenix_kit_referrals/web/overview.ex:46
 #, elixir-autogen, elixir-format
 msgid "Deleted code"
 msgstr "Kustutatud kood"
@@ -608,7 +609,7 @@ msgstr "Kasutaja kohta kuni"
 msgid "Max uses"
 msgstr "Kasutuskordi kuni"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:106
+#: lib/phoenix_kit_referrals/web/form.html.heex:88
 #, elixir-autogen, elixir-format
 msgid "No matches"
 msgstr "Vasteid pole"
@@ -619,7 +620,7 @@ msgstr "Vasteid pole"
 msgid "No referral codes have been used yet."
 msgstr "Ühtegi suunamiskoodi pole veel kasutatud."
 
-#: lib/phoenix_kit_referrals/web/overview.ex:27
+#: lib/phoenix_kit_referrals/web/overview.ex:29
 #, elixir-autogen, elixir-format
 msgid "Program overview and recent activity"
 msgstr "Programmi ülevaade ja viimased tegevused"
@@ -629,7 +630,7 @@ msgstr "Programmi ülevaade ja viimased tegevused"
 msgid "Recent Activity"
 msgstr "Viimased tegevused"
 
-#: lib/phoenix_kit_referrals/web/form.html.heex:105
+#: lib/phoenix_kit_referrals/web/form.html.heex:87
 #, elixir-autogen, elixir-format
 msgid "Searching…"
 msgstr "Otsin…"
@@ -649,3 +650,8 @@ msgstr "Kasutaja"
 #, elixir-autogen, elixir-format
 msgid "View all"
 msgstr "Vaata kõiki"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:89
+#, elixir-autogen, elixir-format
+msgid "Adding…"
+msgstr "Lisan…"

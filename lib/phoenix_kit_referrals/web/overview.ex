@@ -9,6 +9,8 @@ defmodule PhoenixKitReferrals.Web.Overview do
   # Rebind gettext macros to the referrals module's own catalogs (priv/gettext).
   use Gettext, backend: PhoenixKitReferrals.Gettext
 
+  import PhoenixKitReferrals.Web.UserLabel, only: [user_label: 1]
+
   alias PhoenixKit.Settings
   alias PhoenixKitReferrals, as: Referrals
   alias PhoenixKitReferrals.Paths
@@ -38,12 +40,10 @@ defmodule PhoenixKitReferrals.Web.Overview do
     {:noreply, assign(socket, :url_path, URI.parse(uri).path)}
   end
 
-  defp beneficiary_email(%{beneficiary_user: %{email: email}}) when is_binary(email), do: email
-  defp beneficiary_email(_), do: gettext("None")
+  defp beneficiary_email(code), do: user_label(code.beneficiary_user) || gettext("None")
 
   defp usage_code_string(%{referral_code: %{code: code}}) when is_binary(code), do: code
   defp usage_code_string(_), do: gettext("Deleted code")
 
-  defp usage_user_email(%{user: %{email: email}}) when is_binary(email), do: email
-  defp usage_user_email(_), do: gettext("Unknown")
+  defp usage_user_email(usage), do: user_label(usage.user) || gettext("Unknown")
 end

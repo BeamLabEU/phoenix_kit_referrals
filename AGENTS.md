@@ -54,6 +54,7 @@ lib/
       list.ex / list.html.heex                 # Admin list/management LiveView (under Users)
       form.ex / form.html.heex                 # New/edit referral form LiveView
       settings.ex / settings.html.heex         # Admin settings LiveView (under Settings)
+      user_label.ex                            # How the pages name a user (never an organization's placeholder email)
 ```
 
 ### Key Modules
@@ -119,7 +120,9 @@ and `Settings.update_setting_with_module/3` with the module tag `"referral_codes
 **`PhoenixKitReferrals.Migrations`** is the module's versioned chain (`migration_module/0`),
 marker `pkref_schema:<N>` as a `COMMENT ON TABLE` on `phoenix_kit_referral_codes` (none
 reads as 0), currently **V1**. The SQL is data (`up_statements/2`, `down_statements/2`);
-`up/1` / `down/1` `execute/1` it, so they only work inside an `Ecto.Migration` run.
+`up/1` / `down/1` `execute/1` it, so they only work inside an `Ecto.Migration` run. The
+marker, the prefix check and the constraint guard come from core's
+`PhoenixKit.Migrations.ModuleChain`: an unreadable catalog raises, it never reads as 0.
 
 - **V1 adopts the two tables core 2.x's chain created**, exactly as its V135 baseline built
   them, with core's names. On an install upgraded from core 2.x only the marker is new; on a
@@ -142,6 +145,8 @@ reads as 0), currently **V1**. The SQL is data (`up_statements/2`, `down_stateme
   `ensure_current/2` (which no longer creates these tables), replays `up_statements/1`
   (which does), and excludes `:integration` without a
   database.
+- **LiveView tests:** there is no endpoint here, so `test/integration/web_events_test.exs`
+  calls `handle_event/3` on a bare socket and renders the templates with `render/1`.
 
 ## Critical Conventions
 
@@ -185,7 +190,7 @@ auto-filled at signup, including OAuth) is implemented entirely as a client-side
 script rather than a server-side change:
 
 - `js_sources/0` (`lib/phoenix_kit_referrals.ex`, `@impl PhoenixKit.Module` — the
-  3.14.1 core floor declares this callback, so annotating it is safe) ships
+  3.15.0 core floor declares this callback, so annotating it is safe) ships
   `priv/static/assets/phoenix_kit_referrals.js` under the
   global `PhoenixKitReferralsHooks`. Core's `:phoenix_kit_js_sources` compiler folds it
   into the host's `phoenix_kit_modules.js`, already spread into `window.PhoenixKitHooks`
@@ -277,7 +282,7 @@ Start with action verbs: `Add`, `Update`, `Fix`, `Remove`, `Merge`.
 
 ## External Dependencies
 
-- **PhoenixKit** (`>= 3.14.1 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
+- **PhoenixKit** (`>= 3.15.0 and < 4.0.0`, via `pk_dep/3`) — Module behaviour, Settings API, shared
   components, RepoHelper, Utils (Date, UUID, Routes), `Users.Auth`, Dashboard tabs.
 - **Phoenix LiveView** (`~> 1.1`) — admin LiveViews.
 - **ex_doc** (`~> 0.34`, dev only) — documentation generation.
