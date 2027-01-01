@@ -1,0 +1,657 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100 != 11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10||n%100>=20) ? 1 : 2);\n"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:130
+#, elixir-autogen, elixir-format
+msgid "Actions"
+msgstr "Дії"
+
+#: lib/phoenix_kit_referrals/web/list.ex:127
+#, elixir-autogen, elixir-format
+msgid "Activate"
+msgstr "Активувати"
+
+#: lib/phoenix_kit_referrals/web/list.ex:94
+#, elixir-autogen, elixir-format
+msgid "Active"
+msgstr "Активний"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:20
+#: lib/phoenix_kit_referrals/web/overview.html.heex:21
+#, elixir-autogen, elixir-format
+msgid "Active Referrals"
+msgstr "Активні реферальні коди"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:9
+#: lib/phoenix_kit_referrals/web/overview.html.heex:10
+#, elixir-autogen, elixir-format
+msgid "All referrals"
+msgstr "Усі реферальні коди"
+
+#: lib/phoenix_kit_referrals/web/list.ex:134
+#, elixir-autogen, elixir-format
+msgid "Are you sure you want to delete this referral?"
+msgstr "Ви впевнені, що хочете видалити цей реферальний код?"
+
+#: lib/phoenix_kit_referrals/web/list.ex:97
+#: lib/phoenix_kit_referrals/web/list.html.heex:129
+#: lib/phoenix_kit_referrals/web/overview.html.heex:78
+#: lib/phoenix_kit_referrals/web/overview.html.heex:88
+#, elixir-autogen, elixir-format
+msgid "Beneficiary"
+msgstr "Отримувач вигоди"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:58
+#, elixir-autogen, elixir-format
+msgid "Beneficiary User"
+msgstr "Користувач, який отримує вигоду"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:50
+#, elixir-autogen, elixir-format
+msgid "Brief description of this referral"
+msgstr "Короткий опис цього реферального коду"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:156
+#, elixir-autogen, elixir-format
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:74
+#, elixir-autogen, elixir-format
+msgid "Clear selection"
+msgstr "Скинути вибір"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:123
+#: lib/phoenix_kit_referrals/web/overview.html.heex:85
+#: lib/phoenix_kit_referrals/web/overview.html.heex:155
+#, elixir-autogen, elixir-format
+msgid "Code"
+msgstr "Код"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:29
+#, elixir-autogen, elixir-format
+msgid "Code *"
+msgstr "Код *"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:5
+#, elixir-autogen, elixir-format
+msgid "Configure referrals behavior and limits"
+msgstr "Налаштуйте роботу реферальних кодів і ліміти"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:108
+#, elixir-autogen, elixir-format
+msgid "Create First Referral"
+msgstr "Створити перший реферальний код"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
+#, elixir-autogen, elixir-format
+msgid "Create Referral"
+msgstr "Створити реферальний код"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:6
+#, elixir-autogen, elixir-format
+msgid "Create a new referral for user registration"
+msgstr "Створіть новий реферальний код для реєстрації користувачів"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:101
+#, elixir-autogen, elixir-format
+msgid "Create your first referral to start tracking user registrations."
+msgstr "Створіть свій перший реферальний код, щоб почати відстежувати реєстрації користувачів."
+
+#: lib/phoenix_kit_referrals/web/list.ex:96
+#: lib/phoenix_kit_referrals/web/list.html.heex:128
+#, elixir-autogen, elixir-format
+msgid "Created By"
+msgstr "Хто створив"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:123
+#, elixir-autogen, elixir-format
+msgid "Current Configuration"
+msgstr "Поточна конфігурація"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:21
+#: lib/phoenix_kit_referrals/web/overview.html.heex:22
+#, elixir-autogen, elixir-format
+msgid "Currently available"
+msgstr "Зараз доступні"
+
+#: lib/phoenix_kit_referrals/web/list.ex:127
+#, elixir-autogen, elixir-format
+msgid "Deactivate"
+msgstr "Деактивувати"
+
+#: lib/phoenix_kit_referrals/web/list.ex:89
+#: lib/phoenix_kit_referrals/web/list.html.heex:124
+#: lib/phoenix_kit_referrals/web/overview.html.heex:76
+#: lib/phoenix_kit_referrals/web/overview.html.heex:86
+#, elixir-autogen, elixir-format
+msgid "Description"
+msgstr "Опис"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:49
+#, elixir-autogen, elixir-format
+msgid "Description *"
+msgstr "Опис *"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:62
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
+#, elixir-autogen, elixir-format
+msgid "Disabled"
+msgstr "Вимкнено"
+
+#: lib/phoenix_kit_referrals/web/form.ex:293
+#, elixir-autogen, elixir-format
+msgid "Edit Referral"
+msgstr "Редагувати реферальний код"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "Edit referral details"
+msgstr "Змініть дані реферального коду"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:157
+#, elixir-autogen, elixir-format
+msgid "Enable referrals above to access configuration options and allow users to create referrals."
+msgstr "Увімкніть реферальні коди вище, щоб відкрити налаштування й дозволити користувачам створювати коди."
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:82
+#, elixir-autogen, elixir-format
+msgid "Enable referrals in Modules to get started"
+msgstr "Щоб почати, увімкніть реферальні коди в розділі «Модулі»"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:62
+#: lib/phoenix_kit_referrals/web/settings.html.heex:128
+#, elixir-autogen, elixir-format
+msgid "Enabled"
+msgstr "Увімкнено"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:30
+#, elixir-autogen, elixir-format
+msgid "Enter code or generate random"
+msgstr "Введіть код або згенеруйте випадковий"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:101
+#, elixir-autogen, elixir-format
+msgid "Enter max referrals"
+msgstr "Введіть максимум реферальних кодів"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:77
+#, elixir-autogen, elixir-format
+msgid "Enter max uses"
+msgstr "Введіть максимум використань"
+
+#: lib/phoenix_kit_referrals/web/list.ex:91
+#: lib/phoenix_kit_referrals/web/list.html.heex:126
+#, elixir-autogen, elixir-format
+msgid "Expiration"
+msgstr "Закінчується"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:123
+#, elixir-autogen, elixir-format
+msgid "Expiration Date"
+msgstr "Дата закінчення строку дії"
+
+#: lib/phoenix_kit_referrals/web/form.ex:273
+#, elixir-autogen, elixir-format
+msgid "Failed to create referral. Please check the errors below."
+msgstr "Не вдалося створити реферальний код. Перевірте помилки нижче."
+
+#: lib/phoenix_kit_referrals/web/list.ex:56
+#, elixir-autogen, elixir-format
+msgid "Failed to delete referral"
+msgstr "Не вдалося видалити реферальний код"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:147
+#, elixir-autogen, elixir-format
+msgid "Failed to update maximum referrals per user"
+msgstr "Не вдалося оновити максимум реферальних кодів на користувача"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:117
+#, elixir-autogen, elixir-format
+msgid "Failed to update maximum uses per referral"
+msgstr "Не вдалося оновити максимум використань реферального коду"
+
+#: lib/phoenix_kit_referrals/web/list.ex:79
+#, elixir-autogen, elixir-format
+msgid "Failed to update referral status"
+msgstr "Не вдалося оновити статус реферального коду"
+
+#: lib/phoenix_kit_referrals/web/form.ex:287
+#, elixir-autogen, elixir-format
+msgid "Failed to update referral. Please check the errors below."
+msgstr "Не вдалося оновити реферальний код. Перевірте помилки нижче."
+
+#: lib/phoenix_kit_referrals/web/settings.ex:62
+#, elixir-autogen, elixir-format
+msgid "Failed to update referrals requirement setting"
+msgstr "Не вдалося оновити налаштування обов'язковості реферального коду"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:38
+#, elixir-autogen, elixir-format
+msgid "Generate"
+msgstr "Згенерувати"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:207
+#: lib/phoenix_kit_referrals/web/overview.html.heex:195
+#, elixir-autogen, elixir-format
+msgid "Go to Modules"
+msgstr "Перейти до модулів"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:112
+#, elixir-autogen, elixir-format
+msgid "How many referrals each user can create (1-1,000)"
+msgstr "Скільки реферальних кодів може створити кожен користувач (1–1 000)"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:108
+#, elixir-autogen, elixir-format
+msgid "How many times can this referral be used?"
+msgstr "Скільки разів можна використати цей реферальний код?"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:88
+#, elixir-autogen, elixir-format
+msgid "How many times each referral can be used (1-10,000)"
+msgstr "Скільки разів можна використати кожен реферальний код (1–10 000)"
+
+#: lib/phoenix_kit_referrals/web/list.ex:94
+#, elixir-autogen, elixir-format
+msgid "Inactive"
+msgstr "Неактивний"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:137
+#, elixir-autogen, elixir-format
+msgid "Inactive referrals cannot be used for registration"
+msgstr "Неактивні реферальні коди не можна використати для реєстрації"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:134
+#, elixir-autogen, elixir-format
+msgid "Is active?"
+msgstr "Активний?"
+
+#: lib/phoenix_kit_referrals/web/list.ex:29
+#, elixir-autogen, elixir-format
+msgid "Issue and track referrals for user registration"
+msgstr "Створюйте й відстежуйте реферальні коди для реєстрації користувачів"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:127
+#, elixir-autogen, elixir-format
+msgid "Leave empty for no expiration"
+msgstr "Залиште порожнім, якщо строк дії необмежений"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:25
+#, elixir-autogen, elixir-format
+msgid "Make referrals mandatory for user registration"
+msgstr "Зробити реферальний код обов'язковим для реєстрації користувачів"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:143
+#, elixir-autogen, elixir-format
+msgid "Max referrals per user:"
+msgstr "Макс. реферальних кодів на користувача:"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:139
+#, elixir-autogen, elixir-format
+msgid "Max uses per referral:"
+msgstr "Макс. використань реферального коду:"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:96
+#, elixir-autogen, elixir-format
+msgid "Maximum Referrals Per User"
+msgstr "Максимум реферальних кодів на користувача"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:107
+#, elixir-autogen, elixir-format
+msgid "Maximum Uses *"
+msgstr "Максимум використань *"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:72
+#, elixir-autogen, elixir-format
+msgid "Maximum Uses Per Referral"
+msgstr "Максимум використань реферального коду"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:140
+#, elixir-autogen, elixir-format
+msgid "Maximum referrals per user updated to %{count}"
+msgstr "Максимум реферальних кодів на користувача змінено на %{count}"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:110
+#, elixir-autogen, elixir-format
+msgid "Maximum uses per referral updated to %{count}"
+msgstr "Максимум використань реферального коду змінено на %{count}"
+
+#: lib/phoenix_kit_referrals/web/list.ex:101
+#, elixir-autogen, elixir-format
+msgid "Never"
+msgstr "Ніколи"
+
+#: lib/phoenix_kit_referrals/web/form.ex:292
+#: lib/phoenix_kit_referrals/web/list.html.heex:78
+#, elixir-autogen, elixir-format
+msgid "New Referral"
+msgstr "Новий реферальний код"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
+#, elixir-autogen, elixir-format
+msgid "No"
+msgstr "Ні"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:99
+#, elixir-autogen, elixir-format
+msgid "No Referrals"
+msgstr "Немає реферальних кодів"
+
+#: lib/phoenix_kit_referrals/web/list.ex:106
+#: lib/phoenix_kit_referrals/web/list.html.heex:176
+#: lib/phoenix_kit_referrals/web/overview.ex:43
+#, elixir-autogen, elixir-format
+msgid "None"
+msgstr "Немає"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:67
+#, elixir-autogen, elixir-format
+msgid "Optional"
+msgstr "Необов'язково"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:96
+#, elixir-autogen, elixir-format
+msgid "Optional: Search and select a user who will benefit from this referral"
+msgstr "Необов'язково: знайдіть і виберіть користувача, який отримає вигоду від цього реферального коду"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:154
+#, elixir-autogen, elixir-format
+msgid "Please enter a valid number between 1 and 1,000"
+msgstr "Введіть дійсне число від 1 до 1 000"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:124
+#, elixir-autogen, elixir-format
+msgid "Please enter a valid number between 1 and 10,000"
+msgstr "Введіть дійсне число від 1 до 10 000"
+
+#: lib/phoenix_kit_referrals/web/list.ex:68
+#, elixir-autogen, elixir-format
+msgid "Referral activated"
+msgstr "Реферальний код активовано"
+
+#: lib/phoenix_kit_referrals/web/form.ex:267
+#, elixir-autogen, elixir-format
+msgid "Referral created successfully!"
+msgstr "Реферальний код успішно створено!"
+
+#: lib/phoenix_kit_referrals/web/list.ex:68
+#, elixir-autogen, elixir-format
+msgid "Referral deactivated"
+msgstr "Реферальний код деактивовано"
+
+#: lib/phoenix_kit_referrals/web/list.ex:49
+#, elixir-autogen, elixir-format
+msgid "Referral deleted successfully"
+msgstr "Реферальний код успішно видалено"
+
+#: lib/phoenix_kit_referrals/web/form.ex:281
+#, elixir-autogen, elixir-format
+msgid "Referral updated successfully!"
+msgstr "Реферальний код успішно оновлено!"
+
+#: lib/phoenix_kit_referrals.ex:840
+#: lib/phoenix_kit_referrals/web/list.ex:28
+#: lib/phoenix_kit_referrals/web/list.html.heex:93
+#: lib/phoenix_kit_referrals/web/overview.ex:28
+#: lib/phoenix_kit_referrals/web/settings.ex:23
+#, elixir-autogen, elixir-format
+msgid "Referrals"
+msgstr "Реферальні коди"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:196
+#: lib/phoenix_kit_referrals/web/overview.html.heex:187
+#: lib/phoenix_kit_referrals/web/settings.html.heex:155
+#, elixir-autogen, elixir-format
+msgid "Referrals Disabled"
+msgstr "Реферальні коди вимкнено"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:4
+#, elixir-autogen, elixir-format
+msgid "Referrals Settings"
+msgstr "Налаштування реферальних кодів"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:199
+#: lib/phoenix_kit_referrals/web/overview.html.heex:190
+#, elixir-autogen, elixir-format
+msgid "Referrals are currently disabled. Enable them in the Modules page to start creating and managing referrals."
+msgstr "Реферальні коди зараз вимкнено. Увімкніть їх на сторінці «Модулі», щоб почати створювати коди й керувати ними."
+
+#: lib/phoenix_kit_referrals/web/settings.ex:54
+#, elixir-autogen, elixir-format
+msgid "Referrals are now optional"
+msgstr "Реферальний код тепер необов'язковий"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:53
+#, elixir-autogen, elixir-format
+msgid "Referrals are now required"
+msgstr "Реферальний код тепер обов'язковий"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:45
+#: lib/phoenix_kit_referrals/web/overview.html.heex:46
+#, elixir-autogen, elixir-format
+msgid "Referrals with activity"
+msgstr "Реферальні коди з активністю"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:33
+#: lib/phoenix_kit_referrals/web/overview.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Registration count"
+msgstr "Кількість реєстрацій"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:65
+#, elixir-autogen, elixir-format
+msgid "Registration:"
+msgstr "Реєстрація:"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:23
+#, elixir-autogen, elixir-format
+msgid "Require Referrals"
+msgstr "Вимагати реферальний код"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:67
+#, elixir-autogen, elixir-format
+msgid "Required"
+msgstr "Обов'язково"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:133
+#, elixir-autogen, elixir-format
+msgid "Required:"
+msgstr "Обов'язково:"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:86
+#, elixir-autogen, elixir-format
+msgid "Search users by email, username, or name..."
+msgstr "Пошук користувачів за email, ім'ям користувача або іменем..."
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:113
+#, elixir-autogen, elixir-format
+msgid "Set how many users can register using this referral"
+msgstr "Задайте, скільки користувачів можуть зареєструватися за цим реферальним кодом"
+
+#: lib/phoenix_kit_referrals/web/list.ex:93
+#: lib/phoenix_kit_referrals/web/list.html.heex:58
+#: lib/phoenix_kit_referrals/web/list.html.heex:127
+#: lib/phoenix_kit_referrals/web/overview.html.heex:89
+#: lib/phoenix_kit_referrals/web/settings.html.heex:14
+#, elixir-autogen, elixir-format
+msgid "Status"
+msgstr "Статус"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:60
+#: lib/phoenix_kit_referrals/web/settings.html.heex:126
+#, elixir-autogen, elixir-format
+msgid "Status:"
+msgstr "Статус:"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:8
+#: lib/phoenix_kit_referrals/web/overview.html.heex:9
+#, elixir-autogen, elixir-format
+msgid "Total Referrals"
+msgstr "Усього реферальних кодів"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:32
+#: lib/phoenix_kit_referrals/web/overview.html.heex:33
+#, elixir-autogen, elixir-format
+msgid "Total Uses"
+msgstr "Усього використань"
+
+#: lib/phoenix_kit_referrals/web/form.ex:143
+#: lib/phoenix_kit_referrals/web/list.ex:104
+#: lib/phoenix_kit_referrals/web/list.html.heex:167
+#: lib/phoenix_kit_referrals/web/overview.ex:48
+#, elixir-autogen, elixir-format
+msgid "Unknown"
+msgstr "Невідомо"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:149
+#, elixir-autogen, elixir-format
+msgid "Update Referral"
+msgstr "Оновити реферальний код"
+
+#: lib/phoenix_kit_referrals/web/list.ex:90
+#: lib/phoenix_kit_referrals/web/list.html.heex:125
+#: lib/phoenix_kit_referrals/web/overview.html.heex:77
+#: lib/phoenix_kit_referrals/web/overview.html.heex:87
+#, elixir-autogen, elixir-format
+msgid "Usage"
+msgstr "Використання"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:66
+#, elixir-autogen, elixir-format
+msgid "Usage Limits"
+msgstr "Ліміти використання"
+
+#: lib/phoenix_kit_referrals/web/list.html.heex:44
+#: lib/phoenix_kit_referrals/web/overview.html.heex:45
+#, elixir-autogen, elixir-format
+msgid "Used Referrals"
+msgstr "Використані реферальні коди"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:135
+#, elixir-autogen, elixir-format
+msgid "Yes"
+msgstr "Так"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:108
+#, elixir-autogen, elixir-format
+msgid "referrals"
+msgstr "реферальних кодів"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:84
+#, elixir-autogen, elixir-format
+msgid "uses"
+msgstr "використань"
+
+#: lib/phoenix_kit_referrals.ex:842
+#, elixir-autogen, elixir-format
+msgid "Referrals, tracking, and reward programs"
+msgstr "Реферальні коди, відстеження та програми винагород"
+
+#: lib/phoenix_kit_referrals/web/form.ex:167
+#, elixir-autogen, elixir-format
+msgid "Could not generate an unused code. Please try again or enter one manually."
+msgstr "Не вдалося згенерувати невикористаний код. Спробуйте ще раз або введіть код вручну."
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:43
+#, elixir-autogen, elixir-format
+msgid "Accounts created before referrals became required keep their access. Turn this off and they must enter a code too."
+msgstr "Облікові записи, створені до того, як реферальний код став обов'язковим, зберігають доступ. Якщо вимкнути це, їм теж доведеться ввести код."
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:146
+#: lib/phoenix_kit_referrals/web/overview.html.heex:157
+#, elixir-autogen, elixir-format
+msgid "Date"
+msgstr "Дата"
+
+#: lib/phoenix_kit_referrals/web/overview.ex:46
+#, elixir-autogen, elixir-format
+msgid "Deleted code"
+msgstr "Видалений код"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:87
+#, elixir-autogen, elixir-format
+msgid "Existing users keep their access"
+msgstr "Наявні користувачі зберігають доступ"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:88
+#, elixir-autogen, elixir-format
+msgid "Existing users must now enter a referral code"
+msgstr "Наявні користувачі тепер мають ввести реферальний код"
+
+#: lib/phoenix_kit_referrals/web/settings.ex:95
+#, elixir-autogen, elixir-format
+msgid "Failed to update grandfathering setting"
+msgstr "Не вдалося оновити налаштування доступу для наявних користувачів"
+
+#: lib/phoenix_kit_referrals/web/settings.html.heex:41
+#, elixir-autogen, elixir-format
+msgid "Grandfather Existing Users"
+msgstr "Зберегти доступ для наявних користувачів"
+
+#: lib/phoenix_kit_referrals.ex:807
+#, elixir-autogen, elixir-format
+msgid "Max per user"
+msgstr "Макс. на користувача"
+
+#: lib/phoenix_kit_referrals.ex:808
+#, elixir-autogen, elixir-format
+msgid "Max uses"
+msgstr "Макс. використань"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:88
+#, elixir-autogen, elixir-format
+msgid "No matches"
+msgstr "Збігів немає"
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:66
+#: lib/phoenix_kit_referrals/web/overview.html.heex:134
+#, elixir-autogen, elixir-format
+msgid "No referral codes have been used yet."
+msgstr "Жоден реферальний код ще не використано."
+
+#: lib/phoenix_kit_referrals/web/overview.ex:29
+#, elixir-autogen, elixir-format
+msgid "Program overview and recent activity"
+msgstr "Огляд програми та остання активність"
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:130
+#, elixir-autogen, elixir-format
+msgid "Recent Activity"
+msgstr "Остання активність"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:87
+#, elixir-autogen, elixir-format
+msgid "Searching…"
+msgstr "Пошук…"
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:58
+#, elixir-autogen, elixir-format
+msgid "Top Referrals"
+msgstr "Найпопулярніші реферальні коди"
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:144
+#: lib/phoenix_kit_referrals/web/overview.html.heex:156
+#, elixir-autogen, elixir-format
+msgid "Used by"
+msgstr "Хто використав"
+
+#: lib/phoenix_kit_referrals/web/overview.html.heex:60
+#, elixir-autogen, elixir-format
+msgid "View all"
+msgstr "Переглянути все"
+
+#: lib/phoenix_kit_referrals/web/form.html.heex:89
+#, elixir-autogen, elixir-format
+msgid "Adding…"
+msgstr "Додавання…"
