@@ -4,6 +4,22 @@ All notable changes to **PhoenixKitReferrals** are documented here. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.10.0 - 2027-01-01
+
+No migration.
+
+### Changed
+
+- **Requires `phoenix_kit >= 3.15.0 and < 4.0.0`** (was `>= 3.11.0`). Update core together with this release (`mix deps.update phoenix_kit`); a host on an older core stays on the previous version.
+- The beneficiary search is core's `search_picker`, and dates come from core's translations (#10). The Estonian and Russian catalogues are complete again.
+
+### Fixed
+
+- **Clearing the beneficiary of a saved code is saved**; the old one stayed.
+- **The usage limits typed on the settings page are saved.**
+- An organization's placeholder email address is never shown.
+- **`mix phoenix_kit.update` no longer takes an unreadable database for a missing installation.** The migration version is read through core's `ModuleChain`, which raises when it cannot read it. A failed read used to count as "not installed", which could produce a migration whose rollback drops the module's tables. (#10)
+
 ## 0.9.0 - 2026-12-06
 
 ### Changed
